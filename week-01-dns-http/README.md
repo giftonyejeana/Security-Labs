@@ -1,6 +1,6 @@
 ## Goal
 
-I used wireshark to see how a computer finds a website and requests a page. A SOC analyst needs to know what a normal traffic looks like so they can be able to identify suspicious traffic.
+I used Wireshark to see how a computer finds a website and requests a page. A SOC analyst needs to know what a normal traffic looks like so they can identify suspicious traffic.
 
 
 
